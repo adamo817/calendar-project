@@ -1,0 +1,5 @@
+x = input("Enter a string: ")
+line = "-" * (len(x) + 4) 
+print(line)
+print(f"| {x} |")
+print(line)

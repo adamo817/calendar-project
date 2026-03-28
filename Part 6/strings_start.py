@@ -1,0 +1,5 @@
+x = input("Enter a string: ")
+print()
+print(x.lower())
+print(x.upper())
+print(f"{len(x)} characters")
